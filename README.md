@@ -1,6 +1,6 @@
 # GitHub Issue 附件上传演示
 
-同一张超时截图，在 [#1 的独立上传框](https://github.com/649956073/issue-attachment-demo/issues/1) 中显示为文件名，在 [#2 的正文](https://github.com/649956073/issue-attachment-demo/issues/2) 中直接显示图片。打开 [#1 的评论](https://github.com/649956073/issue-attachment-demo/issues/1#issuecomment-7975598679) 还能单独下载日志。
+1同一张超时截图，在 [#1 的独立上传框](https://github.com/649956073/issue-attachment-demo/issues/1) 中显示为文件名，在 [#2 的正文](https://github.com/649956073/issue-attachment-demo/issues/2) 中直接显示图片。打开 [#1 的评论](https://github.com/649956073/issue-attachment-demo/issues/1#issuecomment-7975598679) 还能单独下载日志。
 
 [选择表单](https://github.com/649956073/issue-attachment-demo/issues/new/choose) · [查看全部案例](https://github.com/649956073/issue-attachment-demo/issues) · [下载测试素材包](https://github.com/649956073/issue-attachment-demo/archive/refs/heads/main.zip) · [查看 YAML](.github/ISSUE_TEMPLATE)
 
