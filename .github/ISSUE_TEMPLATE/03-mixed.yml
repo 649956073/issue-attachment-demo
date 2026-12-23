@@ -1,0 +1,25 @@
+name: "03 · 分类上传"
+description: 分别收集截图和诊断包，对比提交后的分区。
+title: "[03] DEMO-42 导出超时"
+body:
+  - type: upload
+    id: screen
+    attributes:
+      label: 界面截图
+      description: 上传 timeout.png。
+    validations:
+      required: true
+  - type: upload
+    id: bundle
+    attributes:
+      label: 诊断包
+      description: 上传 report.zip。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明
+      description: 可继续拖入 demo.log。
+    validations:
+      required: false

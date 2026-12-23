@@ -1,0 +1,11 @@
+name: "02 · 多行文本与附件"
+description: 把截图、日志和复现步骤放在同一段。
+title: "[02] DEMO-42 导出超时"
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: 复现步骤与截图
+      description: 输入“点击导出”，粘贴截图或拖入文件。
+    validations:
+      required: true

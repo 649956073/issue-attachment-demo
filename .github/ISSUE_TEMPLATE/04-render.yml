@@ -1,0 +1,19 @@
+name: "04 · 代码块对照"
+description: 比较普通文本框与 render 代码框的附件入口。
+title: "[04] DEMO-42 导出超时"
+body:
+  - type: textarea
+    id: plain
+    attributes:
+      label: 普通文本框
+      description: 拖入 demo.log。
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: 代码文本框
+      description: 粘贴日志文本，观察工具栏差异。
+      render: shell
+    validations:
+      required: false

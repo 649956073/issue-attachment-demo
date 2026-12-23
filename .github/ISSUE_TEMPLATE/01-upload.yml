@@ -1,0 +1,18 @@
+name: "01 · 独立上传框"
+description: 先留空尝试提交，再上传 demo.log 验证必填。
+title: "[01] DEMO-42 导出超时"
+body:
+  - type: upload
+    id: logfile
+    attributes:
+      label: 错误日志
+      description: 拖入 demo.log 或点击选择文件。
+    validations:
+      required: true
+  - type: upload
+    id: screen
+    attributes:
+      label: 补充截图
+      description: 可选，选择 timeout.png。
+    validations:
+      required: false
